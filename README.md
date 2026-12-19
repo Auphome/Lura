@@ -6,6 +6,8 @@ An ad-free music player for Windows.
 
 Made by me with the help of Claude.
 
+![Lura home screen](screenshot.png)
+
 ## Features
 
 - Search and play music from YouTube Music, YouTube and SoundCloud
