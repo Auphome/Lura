@@ -6,6 +6,15 @@ An ad-free music player for Windows.
 
 Made by me with the help of Claude.
 
+## Features
+
+- Search and play music from YouTube Music, YouTube and SoundCloud
+- Import playlists from Spotify, Apple Music, Deezer, YouTube and SoundCloud
+- Synced lyrics, with translation
+- Download songs to listen offline
+- Several layouts and themes, with colors taken from each cover
+- Equalizer, playback speed and sound ambiences
+
 ## Install
 
 1. Download `Lura-…-Setup.exe` from the [latest version](https://github.com/Auphome/Lura/releases/latest) and open it.
